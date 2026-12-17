@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+*.exe
+*.xpl
+*.acf
+*.obj
+*.png
+*.dds
+*.zip
+*.pdf
+.DS_Store

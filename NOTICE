@@ -1,0 +1,31 @@
+RAP Skylane — source-only distribution
+
+This release includes software developed for the CAP V-SAR project.
+Copyright 2026 CAP V-SAR contributors. The included project source carries
+forward the Apache License, Version 2.0 from the upstream source checkout,
+tag rap-skylane-v1.0.0-beta.1, commit
+06d2e808c948266488ccd781df5f9665c08ad025. See LICENSE.
+
+Source-release changes: guard against pre-existing output paths; omit the
+branch for a registration-specific repaint and its local asset inputs.
+No original repository history is imported.
+
+Laminar Research files, including the stock C172 SP G1000 cockpit/systems
+and NACA 2412 airfoil, come from the operator's own licensed X-Plane 12
+installation. They are not included. The combined generated aircraft is
+for local use only; do not redistribute it.
+
+The exterior is built locally from the FlightGear C182 donor:
+https://github.com/HHS81/c182s/tree/1359d63393c7fc9145953b081d151d93627e791a
+The fetcher checks the pinned archive and required files. The upstream
+root license is GPL-2.0; donor files and generated donor-derived artwork or
+objects are not included or relicensed here. The converter copies the
+donor license and a provenance notice into the local build.
+
+RAPObserver and RAPMission plugins and their observer texture are separate
+dependencies, verified by hashes at build time. They are not included or
+licensed by this repository. See the upstream kit and its notices:
+https://github.com/rpcraighead/RAP-XP12-CT206H/tree/54e2e37e5c11b77c42700ca6db91e0874af3b589/kit
+
+X-Plane SDK headers and fonts are obtained separately. No endorsement by
+Laminar Research, Garmin, Cessna, or Civil Air Patrol is implied.
